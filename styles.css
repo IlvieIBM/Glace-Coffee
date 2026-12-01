@@ -1,0 +1,8 @@
+:root{
+    /* Fonts */
+    --primaryHeading: Georgia, "Times New Roman", serif;
+    --secondaryHeading: Times, "Times New Roman", serif;
+    --bodyFont: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+
+
+}
