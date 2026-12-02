@@ -1,0 +1,15 @@
+.bgText {
+    position: absolute;
+    top: 0%;
+    left: 0;
+   transform: translateX(-4.2%);
+    overflow: hidden;
+    z-index: -1;
+
+    h2 {
+        font-size: 250px;
+        opacity: 20%;
+        white-space: nowrap;
+        font-weight: 200;
+    }
+}

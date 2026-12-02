@@ -1,0 +1,45 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin-top: 0%;
+}
+
+.container-header {
+    width: var(--container-width);
+    margin-inline: auto;
+    padding: 0 var(--space-s);
+}
+
+.container {
+    width: var(--container-width);
+    margin: var(--space-2xl);
+}
+
+h1,
+h2 {
+    font-family: var(--primaryHeading);
+    font-weight: 400;
+}
+
+a {
+    text-decoration: none;
+    color: var(--colourText);
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+body {
+    margin: 0;
+    font-size: var(--space-m);
+    line-height: 1.6;
+    color: var(--colourText);
+    background-color: var(--colourBg);
+    font-family: var(--bodyFont);
+    position: relative;
+    overflow: hidden;
+}

@@ -1,0 +1,50 @@
+.overview {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: var(--space-s);
+    width: 80rem;
+    z-index: 1;
+
+    .latteDescription {
+        padding-top: 75px;
+
+        h3 {
+            font-family: var(--primaryHeading);
+            font-weight: 500;
+            font-size: 50px;
+            line-height: 1;
+            margin-bottom: var(--space-l);
+        }
+
+        p {
+            font-size: 14px;
+            margin-bottom: var(--space-xl);
+        }
+
+        button {
+            border: var(--borderPrimary);
+            border-radius: var(--radiusPill);
+            background: transparent;
+            color: var(--colourText);
+            padding: var(--space-s) var(--space-xl);
+            font-size: 16px;
+
+            &:hover {
+                border: var(--borderHover);
+                transform: translateY(-6px);
+            }
+        }
+    }
+
+    .productImg {
+        position: relative;
+
+        img {
+            position: absolute;
+            top: 0;
+            transform: translateY(-8%);
+        }
+    }
+
+    
+}

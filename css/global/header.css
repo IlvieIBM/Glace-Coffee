@@ -1,0 +1,31 @@
+.headSpace {
+    margin-bottom: 10em;
+
+    .header {
+        display: flex;
+        justify-content: space-between;
+        margin: var(--space-m) var(--space-xs);
+
+        .navBar {
+            display: flex;
+            gap: var(--space-2xl);
+
+            .pressed {
+                color: var(--colourText);
+                font-weight: bold;
+
+                &:hover {
+                    text-decoration: none;
+                }
+            }
+
+            a {
+                color: var(--colourTextAlt);
+
+                &:hover {
+                    text-decoration: underline;
+                }
+            }
+        }
+    }
+}
