@@ -10,7 +10,7 @@
     --colourTextAlt: #DED9D1;
     --colourTextBg: #5E513F;
     --borderPrimary: 1px solid #EDE1D1;
-    --borderHover: 2px solid #FFEA8C;
+    --borderHover: 2px solid #9A811F;
     --borderPressed: 1px solid #B3B0AD;
 
     /* Spaces */
@@ -84,6 +84,20 @@ body {
     .navBar {
         display: flex;
         gap: var(--space-2xl);
+        
+        .pressed{
+            color: var(--colourText);
+            font-weight: bold;
+            &:hover{
+                text-decoration: none;
+            }
+        }
+        a{
+            color: var(--colourTextAlt);
+            &:hover{
+                text-decoration: underline;
+            }
+        }
     }
 }
 .bgText{
@@ -91,6 +105,7 @@ body {
     top: 0%;
     left: -6%;
     overflow: hidden;
+     z-index: -1;
     
     h2{
         font-size: 250px;
@@ -105,6 +120,7 @@ body {
     grid-template-columns: 1fr 1fr 1fr;
     gap: var(--space-s);
     width: 80rem;
+     z-index: 1;
     .latteDescription{
         padding-top: 75px;
         h3{
@@ -125,6 +141,10 @@ body {
             color: var(--colourText);
             padding: var(--space-s) var(--space-xl);
             font-size: 16px;
+            &:hover{
+                border: var(--borderHover);
+                transform: translateY(-6px);
+            }
         }
     }
     .productImg{
@@ -166,6 +186,10 @@ body {
             &:nth-child(4){
                 padding-left: var(--space-s);
                 padding-right: var(--space-m);
+            }
+             &:hover{
+                border: var(--borderHover);
+                transform: translateY(-6px);
             }
         }
     }
