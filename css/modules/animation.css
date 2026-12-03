@@ -14,10 +14,14 @@
     animation: decorationFade 0.7s ease-in-out both;
 }
 
+.category.is-exiting {
+    animation: fadeOut 0.7s ease-out forwards;
+}
+
 @keyframes fadeSlide {
     from {
         opacity: 0;
-        transform: translateY(15px);
+        transform: translateY(40px);
     }
 
     to {
@@ -33,5 +37,17 @@
 
     to {
         opacity: 1;
+    }
+}
+
+@keyframes fadeOut {
+    from {
+        opacity: 1;
+        
+    }
+
+    to {
+        opacity: 0;
+       
     }
 }

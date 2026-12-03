@@ -41,5 +41,8 @@
                     transform: translateY(-6px);
                 }
             }
+             img[aria-pressed ="true"]{
+            border: var(--borderPressed);
+        }
         }
     }
