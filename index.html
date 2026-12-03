@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Glacé - Coffee</title>
     <link rel="stylesheet" href="./css/styles.css">
-    <script src="./script/main.js"></script>
+    <script type="module" src="./script/main.js"></script>
 </head>
 
 <body>
@@ -27,142 +27,206 @@
         <section class="bgText">
             <h2 class="backgroundHeading">Iced Latte Espresso</h2>
         </section>
-        <section id="Latte" class="description">
-            <div class="container">
-                <div class="overview">
-                    <img class="beans" src="./images/coffeeBean.png">
-                    <img class="beans" src="./images/coffeeBean.png">
-                    <img class="beans" src="./images/coffeeBean.png">
-                    <img class="beans" src="./images/coffeeBean.png">
-                    <img class="beans" src="./images/coffeeBean.png">
-                    <img class="beans" src="./images/coffeeBean.png">
-                    <div class="latteDescription">
-                        <h3>Iced Latte & Double Espresso</h3>
-                        <p>Two shots of house esspresso poured over fresh milk and clear ice, silky, balanced and gently
-                            sweet.
-                        </p>
-                        <button class="primaryButton">
-                            Order Now
-                        </button>
-                    </div>
-                    <div class="productImg">
-                        <img src="./images/Latte.png">
-                    </div>
-                    <div class="selection">
-                        <h3>Slow Brewed, Served Cold</h3>
-                        <p>Small-batch ingridients over crystal-clear ice. Refreshing, smooth and made to order.</p>
-                        <ul>
-                            <img src="./images/Latte.png" alt="Click me" id="Latte" class="latte">
-                            <img src="./images/Chocolate.png" alt="Click me" id="Chocholate" class="chocolate">
-                            <img src="./images/Matcha.png" alt="Click me" id="Matcha" class="matcha">
-                            <img src="./images/Tea.png" alt="Click me" id="Tea" class="tea">
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <section id="Chocholate" hidden>
-            <div class="container">
-                <div class="overview">
-                    <img class="beans" src="./images/CocoaBean.png">
-                    <img class="beans" src="./images/CocoaBean.png">
-                    <img class="beans" src="./images/CocoaBean.png">
-                    <img class="beans" src="./images/CocoaBean.png">
-                    <img class="beans" src="./images/CocoaBean.png">
-                    <img class="beans" src="./images/CocoaBean.png">
-                    <div class="latteDescription">
-                        <h3>Iced Chocolate & Dark Cocoa</h3>
-                        <p>70% single-origin cocoa melted into cold milk, finished with shaved chocolate and velvet texture.
-                        </p>
-                        <button class="primaryButton">
-                            Order Now
-                        </button>
-                    </div>
-                    <div class="productImg">
-                        <img src="./images/Chocolate.png">
-                    </div>
-                    <div class="selection">
-                        <h3>Slow Brewed, Served Cold</h3>
-                        <p>Small-batch ingridients over crystal-clear ice. Refreshing, smooth and made to order.</p>
-                        <ul>
-                            <img src="./images/Latte.png" alt="Click me" id="Latte" class="latte">
-                            <img src="./images/Chocolate.png" alt="Click me" id="Chocholate" class="chocolate">
-                            <img src="./images/Matcha.png" alt="Click me" id="Matcha" class="matcha">
-                            <img src="./images/Tea.png" alt="Click me" id="Tea" class="tea">
-                        </ul>
-                    </div>
-                </div>
-            </div>
+        <div class="menu">
+            <section class="category active" id="Latte" data-category="latte">
+                <div class="animationWrapper">
+                    <div class="container">
+                        <div class="decorations">
+                            <img class="beans" src="./images/coffeeBean.png">
+                            <img class="beans" src="./images/coffeeBean.png">
+                            <img class="beans" src="./images/coffeeBean.png">
+                            <img class="beans" src="./images/coffeeBean.png">
+                            <img class="beans" src="./images/coffeeBean.png">
+                            <img class="beans" src="./images/coffeeBean.png">
+                        </div>
+                        <div class="overviewAnimation">
+                            <div class="overview">
 
-        </section>
-        <section id="Matcha" hidden>
-            <div class="container">
-                <div class="overview">
-                    <img class="beans" src="./images/MatchaLeave.png">
-                    <img class="beans" src="./images/MatchaLeave.png">
-                    <img class="beans" src="./images/MatchaLeave.png">
-                    <img class="beans" src="./images/MatchaLeave.png">
-                    <img class="beans" src="./images/MatchaLeave.png">
-                    <img class="beans" src="./images/MatchaLeave.png">
-                    <div class="latteDescription">
-                        <h3>Iced Matcha & Ceremonial Green</h3>
-                        <p>Stone-ground ceremonial matcha whisked to a bright, creamy green and layered over milk and ice.
-                        </p>
-                        <button class="primaryButton">
-                            Order Now
-                        </button>
+                                <div class="latteDescription">
+                                    <h3>Iced Latte & Double Espresso</h3>
+                                    <p>Two shots of house esspresso poured over fresh milk and clear ice, silky,
+                                        balanced
+                                        and
+                                        gently
+                                        sweet.
+                                    </p>
+                                    <button class="primaryButton">
+                                        Order Now
+                                    </button>
+                                </div>
+                                <div class="productImg">
+                                    <img src="./images/Latte.png">
+                                </div>
+                                <div class="selection">
+                                    <h3>Slow Brewed, Served Cold</h3>
+                                    <p>Small-batch ingridients over crystal-clear ice. Refreshing, smooth and made to
+                                        order.
+                                    </p>
+                                    <ul>
+                                        <img src="./images/Latte.png" alt="Latte" id="Latte" class="latte beverage"
+                                            aria-pressed="true">
+
+                                        <img src="./images/Chocolate.png" alt="Chocolate" id="Chocholate"
+                                            class="chocolate beverage" aria-pressed="false">
+
+                                        <img src="./images/Matcha.png" alt="Matcha" id="Matcha" class="matcha beverage"
+                                            aria-pressed="false">
+
+                                        <img src="./images/Tea.png" alt="Tea" id="Tea" class="tea beverage"
+                                            aria-pressed="false">
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
                     </div>
-                    <div class="productImg">
-                        <img src="./images/Matcha.png">
+            </section>
+            <section class="category" id="Chocholate" data-category="chocholate">
+
+                <div class="container">
+                    <div class="decorations">
+                        <img class="beans" src="./images/CocoaBean.png">
+                        <img class="beans" src="./images/CocoaBean.png">
+                        <img class="beans" src="./images/CocoaBean.png">
+                        <img class="beans" src="./images/CocoaBean.png">
+                        <img class="beans" src="./images/CocoaBean.png">
+                        <img class="beans" src="./images/CocoaBean.png">
                     </div>
-                    <div class="selection">
-                        <h3>Slow Brewed, Served Cold</h3>
-                        <p>Small-batch ingridients over crystal-clear ice. Refreshing, smooth and made to order.</p>
-                        <ul>
-                            <img src="./images/Latte.png" alt="Click me" id="Latte" class="latte">
-                            <img src="./images/Chocolate.png" alt="Click me" id="Chocholate" class="chocolate">
-                            <img src="./images/Matcha.png" alt="Click me" id="Matcha" class="matcha">
-                            <img src="./images/Tea.png" alt="Click me" id="Tea" class="tea">
-                        </ul>
+                    <div class="overviewAnimation">
+                        <div class="overview">
+
+                            <div class="latteDescription">
+                                <h3>Iced Chocolate & Dark Cocoa</h3>
+                                <p>70% single-origin cocoa melted into cold milk, finished with shaved chocolate and
+                                    velvet
+                                    texture.
+                                </p>
+                                <button class="primaryButton">
+                                    Order Now
+                                </button>
+                            </div>
+                            <div class="productImg">
+                                <img src="./images/Chocolate.png">
+                            </div>
+                            <div class="selection">
+                                <h3>Slow Brewed, Served Cold</h3>
+                                <p>Small-batch ingridients over crystal-clear ice. Refreshing, smooth and made to order.
+                                </p>
+                                <ul>
+                                    <img src="./images/Latte.png" alt="Latte" id="Latte" class="latte beverage"
+                                        aria-pressed="true">
+
+                                    <img src="./images/Chocolate.png" alt="Chocolate" id="Chocholate"
+                                        class="chocolate beverage" aria-pressed="false">
+
+                                    <img src="./images/Matcha.png" alt="Matcha" id="Matcha" class="matcha beverage"
+                                        aria-pressed="false">
+
+                                    <img src="./images/Tea.png" alt="Tea" id="Tea" class="tea beverage"
+                                        aria-pressed="false">
+                                </ul>
+                            </div>
+                        </div>
                     </div>
                 </div>
-            </div>
+            </section>
+            <section class="category" id="Matcha" data-category="matcha">
 
-        </section>
-        <section id="Tea" hidden>
-            <div class="container">
-                <div class="overview">
-                    <img class="beans" src="./images/Lemon.png">
-                    <img class="beans" src="./images/Lemon.png">
-                    <img class="beans" src="./images/Lemon.png">
-                    <img class="beans" src="./images/Lemon.png">
-                    <img class="beans" src="./images/Lemon.png">
-                    <img class="beans" src="./images/Lemon.png">
-                    <div class="latteDescription">
-                        <h3>Iced Tea & Sicilian Lemon</h3>
-                        <p> Cold-steeped balck tea with fresh lemon and a hint of mint, crisp, clean and endlessly refreshing. 
-                        </p>
-                        <button class="primaryButton">
-                            Order Now
-                        </button>
+                <div class="container">
+                    <div class="decorations">
+                        <img class="beans" src="./images/MatchaLeave.png">
+                        <img class="beans" src="./images/MatchaLeave.png">
+                        <img class="beans" src="./images/MatchaLeave.png">
+                        <img class="beans" src="./images/MatchaLeave.png">
+                        <img class="beans" src="./images/MatchaLeave.png">
+                        <img class="beans" src="./images/MatchaLeave.png">
                     </div>
-                    <div class="productImg">
-                        <img src="./images/Tea.png">
-                    </div>
-                    <div class="selection">
-                        <h3>Slow Brewed, Served Cold</h3>
-                        <p>Small-batch ingridients over crystal-clear ice. Refreshing, smooth and made to order.</p>
-                        <ul>
-                            <img src="./images/Latte.png" alt="Click me" id="Latte" class="latte">
-                            <img src="./images/Chocolate.png" alt="Click me" id="Chocholate" class="chocolate">
-                            <img src="./images/Matcha.png" alt="Click me" id="Matcha" class="matcha">
-                            <img src="./images/Tea.png" alt="Click me" id="Tea" class="tea">
-                        </ul>
+                    <div class="overviewAnimation">
+                        <div class="overview">
+
+                            <div class="latteDescription">
+                                <h3>Iced Matcha & Ceremonial Green</h3>
+                                <p>Stone-ground ceremonial matcha whisked to a bright, creamy green and layered over
+                                    milk
+                                    and ice.
+                                </p>
+                                <button class="primaryButton">
+                                    Order Now
+                                </button>
+                            </div>
+                            <div class="productImg">
+                                <img src="./images/Matcha.png">
+                            </div>
+                            <div class="selection">
+                                <h3>Slow Brewed, Served Cold</h3>
+                                <p>Small-batch ingridients over crystal-clear ice. Refreshing, smooth and made to order.
+                                </p>
+                                <ul>
+                                    <img src="./images/Latte.png" alt="Latte" id="Latte" class="latte beverage"
+                                        aria-pressed="true">
+
+                                    <img src="./images/Chocolate.png" alt="Chocolate" id="Chocholate"
+                                        class="chocolate beverage" aria-pressed="false">
+
+                                    <img src="./images/Matcha.png" alt="Matcha" id="Matcha" class="matcha beverage"
+                                        aria-pressed="false">
+
+                                    <img src="./images/Tea.png" alt="Tea" id="Tea" class="tea beverage"
+                                        aria-pressed="false">
+                                </ul>
+                            </div>
+                        </div>
                     </div>
                 </div>
-            </div>
+            </section>
+            <section class="category" id="Tea" data-category="tea">
 
-        </section>
+                <div class="container">
+                    <div class="decorations">
+                        <img class="beans" src="./images/Lemon.png">
+                        <img class="beans" src="./images/Lemon.png">
+                        <img class="beans" src="./images/Lemon.png">
+                        <img class="beans" src="./images/Lemon.png">
+                        <img class="beans" src="./images/Lemon.png">
+                        <img class="beans" src="./images/Lemon.png">
+                    </div>
+                    <div class="overviewAnimation">
+                        <div class="overview">
+                            <div class="latteDescription">
+                                <h3>Iced Tea & Sicilian Lemon</h3>
+                                <p> Cold-steeped balck tea with fresh lemon and a hint of mint, crisp, clean and
+                                    endlessly
+                                    refreshing.
+                                </p>
+                                <button class="primaryButton">
+                                    Order Now
+                                </button>
+                            </div>
+                            <div class="productImg">
+                                <img src="./images/Tea.png">
+                            </div>
+                            <div class="selection">
+                                <h3>Slow Brewed, Served Cold</h3>
+                                <p>Small-batch ingridients over crystal-clear ice. Refreshing, smooth and made to order.
+                                </p>
+                                <ul>
+                                    <img src="./images/Latte.png" alt="Latte" id="Latte" class="latte beverage"
+                                        aria-pressed="true">
+
+                                    <img src="./images/Chocolate.png" alt="Chocolate" id="Chocholate"
+                                        class="chocolate beverage" aria-pressed="false">
+
+                                    <img src="./images/Matcha.png" alt="Matcha" id="Matcha" class="matcha beverage"
+                                        aria-pressed="false">
+
+                                    <img src="./images/Tea.png" alt="Tea" id="Tea" class="tea beverage"
+                                        aria-pressed="false">
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
 
     </main>
     <footer>
