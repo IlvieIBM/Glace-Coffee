@@ -98,15 +98,16 @@
         max-width: 660px;
         margin-inline: auto;
         grid-template-columns: 1fr;
-        .latteDescription{
+
+        .latteDescription {
             padding-top: 0;
         }
-        }
-        .productImg{
-            img{
-                transform: translateY(-25%);
-            }
-        }
-        
     }
+
+    .productImg {
+        img {
+            transform: translateY(-25%);
+        }
+    }
+
 }
