@@ -1,48 +1,63 @@
 .selection {
+    display: flex;
+    flex-direction: column;
+    padding-top: 75px;
+
+    h3 {
+        font-family: var(--secondaryHeading);
+        font-weight: 500;
+        font-style: italic;
+        font-size: 2rem;
+        margin-bottom: var(--space-s);
+    }
+
+    p {
+        margin-bottom: var(--space-xl);
+        font-size: 14px;
+    }
+
+    ul {
         display: flex;
-        flex-direction: column;
-        padding-top: 75px;
+        gap: var(--space-m);
+        padding-left: 0%;
 
-        h3 {
-            font-family: var(--secondaryHeading);
-            font-weight: 500;
-            font-style: italic;
-            font-size: 2rem;
-            margin-bottom: var(--space-s);
-        }
-
-        p {
-            margin-bottom: var(--space-xl);
-            font-size: 14px;
-        }
-
-        ul {
-            display: flex;
-            gap: var(--space-m);
-            padding-left: 0%;
-
-            img {
-                height: 8em;
-                border: var(--borderPrimary);
-                border-radius: var(--radius-m);
-
-                &:nth-child(1),
-                &:nth-child(2) {
-                    padding: 0 var(--space-xs);
-                }
-
-                &:nth-child(4) {
-                    padding-left: var(--space-s);
-                    padding-right: var(--space-m);
-                }
-
-                &:hover {
-                    border: var(--borderHover);
-                    transform: translateY(-6px);
-                }
+        img {
+            height: 8em;
+            border: var(--borderPrimary);
+            border-radius: var(--radius-m);
+            &:nth-child(1),
+            &:nth-child(2) {
+                padding: 0 var(--space-xs);
             }
-             img[aria-pressed ="true"]{
+
+            &:nth-child(4) {
+                padding-left: var(--space-s);
+                padding-right: var(--space-m);
+            }
+
+            &:hover {
+                border: var(--borderHover);
+                transform: translateY(-6px);
+            }
+        }
+
+        img[aria-pressed="true"] {
             border: var(--borderPressed);
         }
-        }
     }
+     @media (max-width: 1438px) {
+        padding-top: 20px;
+        h3{
+            font-size: 20px;
+        }
+        p{
+            font-size: 12px;
+            text-wrap: balance;
+        }
+        ul{
+            img{
+                height: 5em;
+            }
+        }
+     }
+}

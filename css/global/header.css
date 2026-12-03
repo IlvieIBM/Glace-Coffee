@@ -1,5 +1,6 @@
 .headSpace {
     margin-bottom: 10em;
+    position: sticky;
 
     .header {
         display: flex;
@@ -28,4 +29,7 @@
             }
         }
     }
+    @media (max-width:940px) {
+            margin-bottom: 3em;
+        }
 }

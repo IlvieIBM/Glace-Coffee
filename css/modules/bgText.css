@@ -12,4 +12,8 @@
         white-space: nowrap;
         font-weight: 200;
     }
+    
+    @media (max-width:940px) {
+        display: none;
+    }
 }

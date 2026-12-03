@@ -5,15 +5,10 @@
     margin-top: 0%;
 }
 
-.container-header {
-    width: var(--container-width);
+.container {
+    max-width: var(--container-width);
     margin-inline: auto;
     padding: 0 var(--space-s);
-}
-
-.container {
-    width: var(--container-width);
-    margin: var(--space-2xl);
 }
 
 h1,
