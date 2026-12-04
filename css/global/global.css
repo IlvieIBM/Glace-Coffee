@@ -3,6 +3,7 @@
 *::after {
     box-sizing: border-box;
     margin-top: 0%;
+    
 }
 
 .container {
@@ -36,5 +37,8 @@ body {
     background-color: var(--colourBg);
     font-family: var(--bodyFont);
     position: relative;
-    overflow: hidden;
+    overflow: hidden; 
+    @media (max-width:660px) {
+        overflow: scroll;
+    }
 }

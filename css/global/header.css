@@ -32,4 +32,7 @@
     @media (max-width:940px) {
             margin-bottom: 3em;
         }
+        @media (max-width:490px) {
+            
+        }
 }

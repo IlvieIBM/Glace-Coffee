@@ -1,7 +1,7 @@
 .overview {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
-    grid-template-rows: 1fr 1fr;
+    grid-template-rows: auto;
     gap: var(--space-s);
     max-width: 80rem;
     z-index: 1;
@@ -45,7 +45,7 @@
         img {
             position: absolute;
             top: 0;
-            transform: translateY(-8%);
+
         }
 
     }
@@ -77,14 +77,14 @@
         grid-template-columns: repeat(2, 1fr);
 
         .latteDescription {
+            padding-top: 250px;
             margin-bottom: 10rem;
         }
 
         .productImg {
             img {
-                transform: translateY(8%);
                 height: 30rem;
-                transform: translateX(20%);
+
             }
         }
 
@@ -96,18 +96,27 @@
 
     @media (max-width:660px) {
         max-width: 660px;
-        margin-inline: auto;
         grid-template-columns: 1fr;
+        justify-items: center;
 
         .latteDescription {
             padding-top: 0;
         }
-    }
 
-    .productImg {
-        img {
-            transform: translateY(-25%);
+        .productImg {
+            display: flex;
+            justify-content: center;
+            width: 100%;
+            height: 100%;
+            img {
+                display: block;
+                max-width: 100%;
+                height: 30em;
+                transform: translateY(-35%)
+            }
         }
     }
+
+
 
 }

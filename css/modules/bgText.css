@@ -2,8 +2,7 @@
     position: absolute;
     top: 0%;
     left: 0;
-   transform: translateX(-4.2%);
-    overflow: hidden;
+    transform: translateX(-4.2%);
     z-index: -1;
 
     h2 {
@@ -11,9 +10,13 @@
         opacity: 20%;
         white-space: nowrap;
         font-weight: 200;
+
+        @media (max-width:940px) {
+            font-size: 150px;
+        }
     }
-    
-    @media (max-width:940px) {
+
+    @media (max-width:660px) {
         display: none;
     }
 }

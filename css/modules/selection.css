@@ -60,4 +60,21 @@
             }
         }
      }
+
+     @media (max-width:660px) {
+        
+        h3, p{
+            display: none;
+        }
+        ul{
+            padding-top: 300px;
+            img{
+                 &:nth-child(1),
+            &:nth-child(2),
+            &:nth-child(4) {
+                padding: 0%;
+            }
+            }
+        }
+     }
 }
